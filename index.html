@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colaboración: DAVID XIT x ISXGAMERPOWER</title>
+<meta name="claude:search" content="Página de colaboración entre DAVID XIT e ISXGAMERPOWER. Se visitan cuatro canales de WhatsApp para desbloquear un link. Fondo negro con letras y bordes RGB.">
+<style>
+:root{--rgb:linear-gradient(90deg,#f05,#f90,#ff0,#0f6,#0cf,#66f,#f0c,#f05)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:#000;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+main{width:100%;max-width:400px}
+h1,h2,.rgb{background:var(--rgb);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rgb 3s linear infinite}
+h1{font-size:1.9rem;margin:0 0 8px;font-weight:900}
+h2{font-size:1.2rem;margin:26px 0 4px}
+.boton{display:block;margin-top:12px;padding:3px;border-radius:14px;background:var(--rgb);background-size:200% 100%;animation:rgb 3s linear infinite;text-decoration:none}
+.boton span{display:block;padding:14px;border-radius:11px;background:#000;color:#fff;font-weight:700}
+.hecho span{background:transparent;color:#000;animation:none}
+p,.boton:not(.hecho) span{animation:letras 3s linear infinite}
+@keyframes letras{0%,100%{color:#ff3377}17%{color:#ff9900}33%{color:#ffff00}50%{color:#00ff66}67%{color:#00ccff}83%{color:#b266ff}}
+#final{margin-top:32px}
+#final.bloqueado{opacity:.7;pointer-events:none}
+@keyframes rgb{to{background-position:200% 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <h1>🔥 COLABORACIÓN ÉPICA 🔥</h1>
+  <p>Entrá a los 4 canales para desbloquear el link 👇</p>
+
+  <h2>DAVID XIT</h2>
+  <a class="boton canal" target="_blank" rel="noopener" href="https://whatsapp.com/channel/0029Vb8RxuULY6d1TyCkz12s"><span>Canal DAVID XIT</span></a>
+  <a class="boton canal" target="_blank" rel="noopener" href="https://whatsapp.com/channel/0029Vb8S6sU65yDB46hv023D"><span>Canal DAVID XIT²</span></a>
+
+  <h2>ISXGAMERPOWER</h2>
+  <a class="boton canal" target="_blank" rel="noopener" href="https://whatsapp.com/channel/0029Vb8Fd1vFSAtCgZADq41P"><span>Canal ISXGAMERPOWER</span></a>
+  <a class="boton canal" target="_blank" rel="noopener" href="https://whatsapp.com/channel/0029VbDu35k5Ui2ce7cIjK3a"><span>Canal ISXGAMERPOWER²</span></a>
+
+  <a id="final" class="boton bloqueado" aria-disabled="true" target="_blank" rel="noopener"><span>🔒 LINK DE LA COLABORACIÓN AQUÍ (0/4)</span></a>
+</main>
+<script>
+// 👇👇 PONÉ AQUÍ EL LINK QUE VAN A RECIBIR AL COMPLETAR LOS PASOS 👇👇
+const LINK_FINAL = "https://dytlink.site/colab-david-xit-oficial";
+// 👆👆 Cambiá solo lo que está entre las comillas 👆👆
+
+const canales = document.querySelectorAll(".canal");
+const final = document.getElementById("final");
+const visitados = new Set();
+
+canales.forEach(boton => {
+  boton.addEventListener("click", () => {
+    visitados.add(boton.href);
+    boton.classList.add("hecho");
+    const texto = final.querySelector("span");
+    if (visitados.size < canales.length) {
+      texto.textContent = "🔒 LINK DE LA COLABORACIÓN AQUÍ (" + visitados.size + "/4)";
+    } else {
+      final.href = LINK_FINAL;
+      final.classList.remove("bloqueado");
+      final.removeAttribute("aria-disabled");
+      texto.textContent = "🔓 LINK DE LA COLABORACIÓN AQUÍ";
+    }
+  });
+});
+</script>
+</body>
+</html>
